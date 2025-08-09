@@ -1,48 +1,144 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# Resource Guardian 🛡️
 
-# Getting Started
+**Your Personal Resource Management Companion**
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+Resource Guardian is a comprehensive mobile application designed to help you take control of your financial resources, manage your digital behavior, and achieve your personal development goals. Built specifically for the Kenyan context with M-Pesa integration and culturally relevant features.
 
-## Step 1: Start Metro
+## 🌟 Core Features
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+### 💰 Financial Management
+- **M-Pesa Integration**: Automatic SMS reading and transaction tracking
+- **Smart Categorization**: Intelligent spending categorization (food, transport, entertainment, etc.)
+- **Virtual Savings Wallet**: Time-locked savings with 12-hour delay unlock for safety
+- **Budget Tracking**: Monthly budget management with spending alerts
+- **Financial Education**: Kenyan-focused financial literacy content
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+### 🔒 Behavior Control System
+- **Content Blocking**: Complete pornographic content blocking across all browsers and apps using image recognition
+- **Social Media Time Limits**: Default 30min, maximum 1 hour, user adjustable with warnings
+- **Smart Overlay System**: Real-time app usage monitoring and control
+- **Cross-platform Detection**: Works with Chrome, Firefox, Instagram, TikTok, Twitter, and more
 
-```sh
-# Using npm
-npm start
+### 🎯 Goal Planning & Tracking
+- **Personal Goals**: Financial, behavioral, and personal development goals
+- **Progress Tracking**: Hour-by-hour dedication tracking for consistency
+- **Streak Management**: Build and maintain positive habit streaks
+- **Achievement Rewards**: Motivational milestones and celebrations
 
-# OR using Yarn
-yarn start
-```
+### 💪 Daily Motivation System
+- **Biblical Wisdom**: Daily inspirational quotes from scripture
+- **Philosophical Insights**: Wisdom from great thinkers and philosophers
+- **Performance Alerts**: Custom notifications for goal reminders
+- **Educational Content**: Financial literacy and personal development lessons
 
-## Step 2: Build and run your app
+## 🏗️ Technical Architecture
 
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
+### Built With
+- **React Native** - Cross-platform mobile development
+- **TypeScript** - Type-safe development
+- **React Native Paper** - Material Design 3 UI components
+- **React Navigation** - Modern navigation system
+- **AsyncStorage** - Local data persistence
+- **SQLite** - Offline-first database
 
-### Android
+### Key Principles
+- **Offline-First**: Most features work without internet connection
+- **Privacy-Focused**: User data stays on device unless explicitly shared
+- **Modern UI/UX**: Intuitive, clean, and responsive design
+- **Kenyan Context**: M-Pesa integration, local financial instruments
+- **Performance Optimized**: Fast startup, smooth animations
 
-```sh
-# Using npm
-npm run android
+## 🚀 Getting Started
 
-# OR using Yarn
-yarn android
-```
+### Prerequisites
+- Node.js (v18 or higher)
+- React Native CLI
+- Android Studio (for Android development)
+- Xcode (for iOS development - macOS only)
 
-### iOS
+### Installation
 
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
+1. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
+2. **iOS Setup** (macOS only)
+   ```bash
+   cd ios && pod install && cd ..
+   ```
 
-```sh
-bundle install
-```
+3. **Start Metro Bundler**
+   ```bash
+   npx react-native start
+   ```
 
-Then, and every time you update your native dependencies, run:
+4. **Run on Android**
+   ```bash
+   npx react-native run-android
+   ```
+
+5. **Run on iOS** (macOS only)
+   ```bash
+   npx react-native run-ios
+   ```
+
+## 📱 Main Screens
+
+### Dashboard
+- Real-time financial overview
+- Behavior score tracking
+- Daily progress summary
+- Quick action buttons
+- Motivational quote of the day
+
+### Financial Management
+- M-Pesa transaction tracking
+- Spending category breakdown
+- Savings goals with time locks
+- Budget progress monitoring
+
+### Behavior Control
+- Social media usage tracking
+- Content blocking status
+- App usage statistics
+- Time limit management
+
+### Goals & Progress
+- Active goals overview
+- Progress visualization
+- Streak tracking
+- Achievement milestones
+
+### Daily Motivation
+- Inspirational quotes
+- Financial education lessons
+- Personal development content
+
+## 🛣️ Development Roadmap
+
+### Phase 1: Core Features ✅
+- Modern UI with Material Design 3
+- Financial tracking foundation
+- Behavior control basics
+- Goal setting system
+- Motivational content
+
+### Phase 2: Enhanced Features (Next)
+- M-Pesa SMS integration
+- Advanced content blocking
+- Offline data synchronization
+- Performance optimization
+
+### Phase 3: Advanced Features (Planned)
+- Machine learning for spending predictions
+- Advanced image recognition
+- Community features
+- Swahili language support
+
+---
+
+**"Take control of your resources, take control of your future."** 🚀
 
 ```sh
 bundle exec pod install
