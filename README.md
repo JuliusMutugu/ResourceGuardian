@@ -54,7 +54,7 @@ Resource Guardian is a comprehensive mobile application designed to help you tak
 - Node.js (v18 or higher)
 - React Native CLI
 - Android Studio (for Android development)
-- Xcode (for iOS development - macOS only)
+- Physical Android device with USB debugging enabled
 
 ### Installation
 
@@ -63,25 +63,33 @@ Resource Guardian is a comprehensive mobile application designed to help you tak
    npm install
    ```
 
-2. **iOS Setup** (macOS only)
-   ```bash
-   cd ios && pod install && cd ..
-   ```
-
-3. **Start Metro Bundler**
+2. **Start Metro Bundler**
    ```bash
    npx react-native start
    ```
 
-4. **Run on Android**
+3. **Run on Android Device**
    ```bash
    npx react-native run-android
    ```
 
-5. **Run on iOS** (macOS only)
+### Physical Device Setup
+1. **Enable Developer Options** on your Android device:
+   - Go to Settings → About Phone
+   - Tap "Build Number" 7 times
+   - Go back to Settings → Developer Options
+   - Enable "USB Debugging"
+
+2. **Connect your device** via USB and allow debugging when prompted
+
+3. **Verify device connection**:
    ```bash
-   npx react-native run-ios
+   adb devices
    ```
+
+---
+
+**"Take control of your resources, take control of your future."** 🚀
 
 ## 📱 Main Screens
 
